@@ -1002,7 +1002,7 @@ margin-top:20px;
         "Creche Supervisors": "👩‍💼",
         "Creche Caregivers": "👨‍👩‍👧‍👦"
     };
-    const BASE_URL = "https://shishughar.in";
+    const BASE_URL = window.location.origin;
     const cardReferences = {};
     const expectedTitles = [
         "Operational Creches",

@@ -253,7 +253,7 @@ frappe.pages['review-report-card'].on_page_load = function (wrapper) {
     }
 
     async function updateActiveCrecheCount() {
-        const baseUrl = `${BASE_URL}api/method/frappe.apf.page.review_report_card.review_apis`;
+        const baseUrl = `${BASE_URL}/api/method/frappe.apf.page.review_report_card.review_apis`;
         const apiParams = {
             partner_id: null, state_id: null, district_id: null, gp_id: null,
             block_id: null, supervisor_id: null, creche_id: null, year: null, month: null,
@@ -527,7 +527,7 @@ frappe.pages['review-report-card'].on_page_load = function (wrapper) {
         </html>
     `);
 
-    const BASE_URL = "https://shishughar.in/";
+    const BASE_URL = window.location.origin;
     const cardReferences = {};
 
     function createCardWithLoader(cardId, title) {
@@ -609,7 +609,7 @@ frappe.pages['review-report-card'].on_page_load = function (wrapper) {
     }
 
     async function fetchDashboardData() {
-        const baseUrl = `${BASE_URL}api/method/frappe.apf.page.review_report_card.review_apis`;
+        const baseUrl = `${BASE_URL}/api/method/frappe.apf.page.review_report_card.review_apis`;
 
         const apiParams = {
             partner_id: null, state_id: null, district_id: null, gp_id: null,
@@ -742,7 +742,7 @@ frappe.pages['review-report-card'].on_page_load = function (wrapper) {
             }
         }
 
-        const apiUrl = `${BASE_URL}api/method/frappe.apf.page.review_report_card.review_details_apis.fetch_card_data?${params.toString()}`;
+        const apiUrl = `${BASE_URL}/api/method/frappe.apf.page.review_report_card.review_details_apis.fetch_card_data?${params.toString()}`;
         const title = item.title;
 
         try {
@@ -852,7 +852,7 @@ frappe.pages['review-report-card'].on_page_load = function (wrapper) {
                                 if (gapStatus) gapParams.append("creche_status_id", gapStatus);
 
                                 const link = document.createElement("a");
-                                link.href = `${BASE_URL}app/query-report/Attendance%20Gap?${gapParams.toString()}`;
+                                link.href = `${BASE_URL}/app/query-report/Attendance%20Gap?${gapParams.toString()}`;
                                 link.target = "_blank";
                                 link.rel = "noopener noreferrer";
                                 link.style.color = "var(--primary-color, #2490ef)";
@@ -873,7 +873,7 @@ frappe.pages['review-report-card'].on_page_load = function (wrapper) {
                                 safetyParams.append("safety_indicators", "1");
 
                                 const link = document.createElement("a");
-                                link.href = `${BASE_URL}app/query-report/Safety%20status?${safetyParams.toString()}`;
+                                link.href = `${BASE_URL}/app/query-report/Safety%20status?${safetyParams.toString()}`;
                                 link.target = "_blank";
                                 link.rel = "noopener noreferrer";
                                 link.style.color = "var(--primary-color, #2490ef)";

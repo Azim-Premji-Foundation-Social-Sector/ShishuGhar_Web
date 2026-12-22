@@ -475,7 +475,7 @@ frappe.pages['mis_dashboard'].on_page_load = function(wrapper) {
 
     `);
 
-const BASE_URL = "https://shishughar.in";
+const BASE_URL = window.location.origin;
 let selectedPartnerId;
 let stateId;
 let district_id;

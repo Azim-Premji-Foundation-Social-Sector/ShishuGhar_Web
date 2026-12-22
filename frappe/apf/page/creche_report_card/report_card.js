@@ -1104,7 +1104,7 @@ frappe.pages["report-card"].on_page_load = function (wrapper) {
         </html>
         `);
 
-    const BASE_URL = "https://shishughar.in/";
+    const BASE_URL = window.location.origin;
     const cardReferences = {};
 
     function createCardWithLoader(cardId, title) {
@@ -1902,13 +1902,13 @@ async function getDocName(type, identifier) {
                                             ]);
                                             
                                             // Open Growth Monitoring page
-                                            const url = `https://shishughar.in/app/growth-monitoring-ch?creche_id=${crecheDocName}&child_id=${childDocName}`;
+                                            const url = `${BASE_URL}/app/growth-monitoring-ch?creche_id=${crecheDocName}&child_id=${childDocName}`;
                                             window.open(url, '_blank');
                                             
                                         } catch (error) {
                                             console.error('Error opening growth monitoring:', error);
                                             // Fallback: use the original identifiers
-                                            const url = `https://shishughar.in/app/growth-monitoring-ch?creche_id=${crecheIdentifier}&child_id=${childIdentifier}`;
+                                            const url = `${BASE_URL}/app/growth-monitoring-ch?creche_id=${crecheIdentifier}&child_id=${childIdentifier}`;
                                             window.open(url, '_blank');
                                         } finally {
                                             // Restore the link text
@@ -2915,7 +2915,7 @@ async function getDocName(type, identifier) {
 // 		</html>
 // 		`);
 
-//     const BASE_URL = "https://shishughar.in/";
+//     const BASE_URL = window.location.origin;
 //     const cardReferences = {};
 
 
@@ -3696,13 +3696,13 @@ async function getDocName(type, identifier) {
 //                                             ]);
                                             
 //                                             // Open Growth Monitoring page
-//                                             const url = `https://shishughar.in/app/growth-monitoring-ch?creche_id=${crecheDocName}&child_id=${childDocName}`;
+//                                             const url = `${BASE_URL}/app/growth-monitoring-ch?creche_id=${crecheDocName}&child_id=${childDocName}`;
 //                                             window.open(url, '_blank');
                                             
 //                                         } catch (error) {
 //                                             console.error('Error opening growth monitoring:', error);
 //                                             // Fallback: use the original identifiers
-//                                             const url = `https://shishughar.in/app/growth-monitoring-ch?creche_id=${crecheIdentifier}&child_id=${childIdentifier}`;
+//                                             const url = `${BASE_URL}/app/growth-monitoring-ch?creche_id=${crecheIdentifier}&child_id=${childIdentifier}`;
 //                                             window.open(url, '_blank');
 //                                         } finally {
 //                                             // Restore the link text

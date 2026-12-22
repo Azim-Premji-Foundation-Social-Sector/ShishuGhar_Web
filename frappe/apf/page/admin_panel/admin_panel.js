@@ -5,7 +5,7 @@ frappe.pages['admin-panel'].on_page_load = function(wrapper) {
 		single_column: true
 	});
 
-    const BASE_URL = "https://shishughar.in";
+    const BASE_URL = window.location.origin;
     let last_results = null;
     let history_log = [];
     let current_page_num = 1;

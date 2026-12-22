@@ -1212,7 +1212,7 @@ frappe.pages['creche_report_card'].on_page_load = function (wrapper) {
         </html>
         `);
 
-    const BASE_URL = "https://shishughar.in/";
+    const BASE_URL = window.location.origin;
     const cardReferences = {};
 
     function createCardWithLoader(cardId, title) {
@@ -2125,13 +2125,13 @@ frappe.pages['creche_report_card'].on_page_load = function (wrapper) {
                                             ]);
 
                                             // Open Growth Monitoring page
-                                            const url = `https://shishughar.in/app/growth-monitoring-ch?creche_id=${crecheDocName}&child_id=${childDocName}${periodParams}`;
+                                            const url = `${BASE_URL}/app/growth-monitoring-ch?creche_id=${crecheDocName}&child_id=${childDocName}${periodParams}`;
                                             window.open(url, '_blank');
 
                                         } catch (error) {
                                             console.error('Error opening growth monitoring:', error);
                                             // Fallback: use the original identifiers
-                                            const url = `https://shishughar.in/app/growth-monitoring-ch?creche_id=${crecheIdentifier}&child_id=${childIdentifier}${periodParams}`;
+                                            const url = `${BASE_URL}/app/growth-monitoring-ch?creche_id=${crecheIdentifier}&child_id=${childIdentifier}${periodParams}`;
                                             window.open(url, '_blank');
                                         } finally {
                                             // Restore the link text
